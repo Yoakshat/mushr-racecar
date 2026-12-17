@@ -1,0 +1,46 @@
+pid:
+  kp: 0.9
+  kd: 0.5
+pp:
+  distance_lookahead: 0.1
+
+# mpc:
+#   K: 2
+#   T: 1
+#   distance_lookahead: 0.1
+
+# couldn't anticipate obstacles; was immediately crashing
+# mpc:
+#   K: 3
+#   T: 3
+#   distance_lookahead: 0.05
+
+# crashed again; lookahead was too high
+# mpc:
+#   K: 3
+#   T: 3
+#   distance_lookahead: 0.2
+
+# mpc:
+#   K: 3
+#   T: 3
+#   distance_lookahead: 0.06
+
+
+# mpc:
+#   K: 10
+#   T: 8
+#   distance_lookahead: 0.1
+
+# PHYS. CAR VALUES
+pid:
+  kp: 0.7
+  kd: 0.5
+pp:
+  distance_lookahead: 0.5
+
+mpc:
+  K: 11
+  T: 7
+  distance_lookahead: 0.75
+  use_costmap: true # Change this to use LiDAR-created costmap
